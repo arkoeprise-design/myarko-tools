@@ -165,7 +165,7 @@ async function refresh(){
 
     button(a,'Copy link',async()=>{
       await navigator.clipboard.writeText(
-        'https://tool.myarko.in/?ref='+r.id
+        'https://arkoeprise-design.github.io/myarko-tools/?ref='+r.id
       );
     });
 
